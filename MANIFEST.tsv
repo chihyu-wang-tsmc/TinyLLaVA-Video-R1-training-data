@@ -1,0 +1,7 @@
+# Hugging Face dataset Zhang199/TinyLLaVA-Video-R1-training-data, revision 87b6047e4479bada98ad17ca48032cf92013190b, listed 2026-12-18
+path	bytes	sha256	check	stored_as	url
+.gitattributes	2461	-	not-copied	-	https://huggingface.co/datasets/Zhang199/TinyLLaVA-Video-R1-training-data/resolve/87b6047e4479bada98ad17ca48032cf92013190b/.gitattributes
+NextQA.zip	2776626214	a63885bd45b27392c587693ac7e8a1dbda56c0d132261138eb155019f0934426	size+hf-lfs-sha256-verified	TinyLLaVA-Video-R1-training-data	https://huggingface.co/datasets/Zhang199/TinyLLaVA-Video-R1-training-data/resolve/87b6047e4479bada98ad17ca48032cf92013190b/NextQA.zip
+README.md	1114	7b31c07d4de66b29562be344b41fe76ac45b2ed4dc9bbd35c69aa4c61cc91b94	size+hf-git-blob-sha1-verified	TinyLLaVA-Video-R1-training-data	https://huggingface.co/datasets/Zhang199/TinyLLaVA-Video-R1-training-data/resolve/87b6047e4479bada98ad17ca48032cf92013190b/README.md
+nextqa-coldstart-16.json	17005	7976f1e3e101fd63f6c4f07cf3bb83360c4374d269324d8e4203059489c916c8	size+hf-git-blob-sha1-verified	TinyLLaVA-Video-R1-training-data	https://huggingface.co/datasets/Zhang199/TinyLLaVA-Video-R1-training-data/resolve/87b6047e4479bada98ad17ca48032cf92013190b/nextqa-coldstart-16.json
+nextqa_0-30s.jsonl	1914931	f5ac7f605c902e823f3877944e560db17126740413b12e392eee5b8f770df213	size+hf-git-blob-sha1-verified	TinyLLaVA-Video-R1-training-data	https://huggingface.co/datasets/Zhang199/TinyLLaVA-Video-R1-training-data/resolve/87b6047e4479bada98ad17ca48032cf92013190b/nextqa_0-30s.jsonl
